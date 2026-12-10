@@ -6,7 +6,7 @@ El proyecto forma parte de los ejercicios prácticos del curso **JavaScript Mode
 
 ## Demo
 
-[Ver el proyecto en GitHub Pages](https://codeyotedev.github.io/carrito-compras-js/)
+[Ver el proyecto en GitHub Pages](https://cchanamedev.github.io/carrito-compras-js/)
 
 ## Vista previa
 
@@ -81,7 +81,7 @@ No se requiere instalar dependencias para ejecutar el proyecto.
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/codeyotedev/carrito-compras-js.git
+   git clone https://github.com/cchanamedev/carrito-compras-js.git
    ```
 
 2. Accede a la carpeta:
